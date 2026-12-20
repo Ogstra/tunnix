@@ -21,9 +21,9 @@ APKs from Releases and the Google Play build are signed with different keys, so 
 
 ## Help
 
-- [Report a bug or ask for a feature](https://github.com/Ogstra/tunnix/issues). In the app, Settings › Report a bug fills in versions and device info for you.
+- [Report a bug or ask for a feature](https://github.com/Ogstra/tunnix/issues). In the app, Settings › About › Report a bug fills in versions and device info for you.
 - [Privacy policy](https://ogstra.github.io/tunnix/privacy)
 
 ## Licenses
 
-Tunnix uses Xray-core (MPL 2.0) and other open-source components; the full list is in the app under Settings › Third-party licenses.
+Tunnix uses Xray-core (MPL 2.0) and other open-source components; the full list is in the app under Settings › About › Third-party licenses.

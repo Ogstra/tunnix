@@ -33,7 +33,7 @@ Your servers, subscriptions, rules, settings and connection logs are stored only
 
 ## Bug reports
 
-If you choose to send a report from Settings › Report a bug, the app opens a GitHub issue form or the share sheet with your description, the app and Android versions, the device model and, if you tick Attach log, a log in which server addresses and credentials are masked. You see and can edit everything before sending, and nothing is sent unless you send it.
+If you choose to send a report from Settings › About › Report a bug, the app opens a GitHub issue form or the share sheet with your description, the app and Android versions, the device model and, if you tick Attach log, a log in which server addresses and credentials are masked. You see and can edit everything before sending, and nothing is sent unless you send it.
 
 ## Children
 
