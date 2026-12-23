@@ -4,7 +4,7 @@ title: Privacy policy
 
 # Tunnix privacy policy
 
-Last updated: December 19, 2026
+Last updated: December 23, 2026
 
 Tunnix is a proxy client: it routes your device's traffic through servers that **you** add. The developer runs no servers, has no user accounts, and receives no data from the app.
 
@@ -16,12 +16,15 @@ Nothing. Tunnix has no analytics, no advertising, no crash-reporting service and
 
 Your servers, subscriptions, rules, settings and connection logs are stored only on your device, in the app's private storage. Android cloud backup is turned off for Tunnix, so they are not copied to Google Drive. You can export a backup file yourself from Settings; where you keep it is up to you.
 
+While connected, Data › Recent requests lists the last sites your device reached. That list is kept in memory only and is erased when you disconnect.
+
 ## Network connections the app makes
 
 - **Your traffic** goes to the servers you configured, according to your routing rules. Those servers are run by you or by whoever gave you the subscription, and their operators' own privacy policies apply. Tunnix does not inspect or store the content of your traffic.
-- **Subscription and rule-set updates** are downloaded from the URLs you added.
+- **Subscription and rule-set updates** are downloaded from the URLs you added. Unless you turn off Settings › Subscriptions › Identify this device to providers, subscription requests include a device ID, the device model and the Android and app versions, which some providers need to count devices.
 - **Latency tests** request `https://www.gstatic.com/generate_204` (Google) through each server, unless you set a different test URL in Settings.
-- **DNS**: by default, encrypted DNS queries go to Cloudflare (`1.1.1.1`) through your server, and direct DNS queries to Google (`8.8.8.8`). You can change both.
+- **Update check** (APKs from GitHub only): once a day, when you open the app, it asks `api.github.com` for the latest version. The request carries no identifier; GitHub sees your IP address, as with any visit to its site. Turn it off in Settings › About › Check for updates daily.
+- **DNS**: by default, encrypted DNS queries go to Cloudflare (`1.1.1.1`) through your server, and direct DNS queries to Google (`8.8.8.8`). Subscription addresses are looked up through encrypted DNS at Cloudflare. You can change all of them.
 
 ## Permissions
 
